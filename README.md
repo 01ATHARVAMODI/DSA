@@ -180,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/01ATHARVAMODI/DSA/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3875-construct-uniform-parity-array-i](https://github.com/01ATHARVAMODI/DSA/tree/master/3875-construct-uniform-parity-array-i) |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/01ATHARVAMODI/DSA/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
+| [3986-number-of-elapsed-seconds-between-two-times](https://github.com/01ATHARVAMODI/DSA/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 ## String
 |  |
 | ------- |
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/01ATHARVAMODI/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/01ATHARVAMODI/DSA/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3498-reverse-degree-of-a-string](https://github.com/01ATHARVAMODI/DSA/tree/master/3498-reverse-degree-of-a-string) |
+| [3986-number-of-elapsed-seconds-between-two-times](https://github.com/01ATHARVAMODI/DSA/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 ## Bracket Sequences
 |  |
 | ------- |
