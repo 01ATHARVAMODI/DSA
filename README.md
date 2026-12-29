@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/01ATHARVAMODI/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/01ATHARVAMODI/DSA/tree/master/0414-third-maximum-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/01ATHARVAMODI/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/01ATHARVAMODI/DSA/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0704-binary-search](https://github.com/01ATHARVAMODI/DSA/tree/master/0704-binary-search) |
 | [0977-squares-of-a-sorted-array](https://github.com/01ATHARVAMODI/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1046-last-stone-weight](https://github.com/01ATHARVAMODI/DSA/tree/master/1046-last-stone-weight) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/01ATHARVAMODI/DSA/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/01ATHARVAMODI/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/01ATHARVAMODI/DSA/tree/master/0387-first-unique-character-in-a-string) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/01ATHARVAMODI/DSA/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [1202-smallest-string-with-swaps](https://github.com/01ATHARVAMODI/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [3483-unique-3-digit-even-numbers](https://github.com/01ATHARVAMODI/DSA/tree/master/3483-unique-3-digit-even-numbers) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/01ATHARVAMODI/DSA/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -194,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/01ATHARVAMODI/DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/01ATHARVAMODI/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/01ATHARVAMODI/DSA/tree/master/0459-repeated-substring-pattern) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/01ATHARVAMODI/DSA/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0678-valid-parenthesis-string](https://github.com/01ATHARVAMODI/DSA/tree/master/0678-valid-parenthesis-string) |
 | [0696-count-binary-substrings](https://github.com/01ATHARVAMODI/DSA/tree/master/0696-count-binary-substrings) |
 | [0709-to-lower-case](https://github.com/01ATHARVAMODI/DSA/tree/master/0709-to-lower-case) |
